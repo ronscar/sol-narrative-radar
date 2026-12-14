@@ -1,0 +1,12 @@
+{
+  "name": "sol-narrative-radar",
+  "version": "1.0.0",
+  "description": "Which narratives are heating up inside Solana right now. Solana-native tokens only, powered by CoinGecko API data.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "start": "node --experimental-strip-types --no-warnings=ExperimentalWarning server.ts"
+  },
+  "license": "MIT"
+}
