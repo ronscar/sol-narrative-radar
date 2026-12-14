@@ -5,6 +5,10 @@ A live radar of 12 narratives, ranked using only Solana-native tokens, plus a re
 
 Live: **https://sol-narrative-radar.vercel.app**
 
+![Solana Narrative Radar](docs/screenshot.png)
+
+Demo video (17s): [docs/demo.mp4](docs/demo.mp4)
+
 Built for **Long Tail: A Solana Hackathon** by CoinGecko API × Superteam · Track: **Analytics, Data & Media**
 
 ---
