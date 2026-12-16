@@ -3,7 +3,7 @@
 **Which narratives are heating up inside Solana right now?**
 A live radar of 12 narratives, ranked using only Solana-native tokens, plus a read-only wallet check that shows which narratives any Solana wallet is riding.
 
-Live: **https://sol-narrative-radar.vercel.app**
+Live: **https://ronscar.github.io/sol-narrative-radar/** (static GitHub Pages build; the original Skydive/Vercel deployment is paused)
 
 ![Solana Narrative Radar](docs/screenshot.png)
 
@@ -44,7 +44,18 @@ Data refreshes every 15 minutes.
 - Each token's Solana **mint address** is the join key between the chain and CoinGecko.
 - Phantom wallet connect (in-app browser deep link on mobile) to load your own wallet in one tap.
 
-## Run it locally
+## Static deployment (GitHub Pages)
+
+`index.html` is a static build of the same app: it renders instantly from the
+`data.json` snapshot, then refreshes live in the browser from the public
+CoinGecko and GeckoTerminal APIs (no API key), and runs the wallet check
+client-side against Solana RPC. Regenerate the snapshot any time with:
+
+```bash
+node scripts/build-snapshot.mjs
+```
+
+## Run it locally (server version)
 
 Requires **Node.js 22.6+** (uses built-in TypeScript type stripping, no dependencies to install).
 
