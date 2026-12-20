@@ -236,7 +236,7 @@ function render(){
  +'<footer>Updated '+new Date(s.updatedAt).toUTCString()+' · refreshes live in your browser · '+s.excluded.multichain+' bridged multichain tokens and '+s.excluded.stable+' stablecoins excluded.<br>'
  +'Data: CoinGecko API (<code>/coins/markets</code>, <code>/coins/list</code>, <code>/coins/{id}</code>) and GeckoTerminal onchain (<code>/networks/solana/trending_pools</code>). Wallet check: Solana RPC <code>getTokenAccountsByOwner</code> (SPL + Token-2022), read-only.<br>'
  +'Built for the Long Tail hackathon by CoinGecko × Superteam. Data only, not financial advice.<br>'
- +'Follow on X: <a href="https://x.com/DontDiisturb" target="_blank" rel="noopener" style="color:#9db4ff;text-decoration:none">@DontDiisturb</a></footer>'
+ +'<a href="https://x.com/DontDiisturb" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:9px 16px;border:1px solid #ffffff26;border-radius:999px;background:linear-gradient(135deg,#ffffff14,#ffffff05);color:#fff;text-decoration:none;font-weight:600;font-size:13px;box-shadow:0 4px 18px #00000055;transition:all .2s" onmouseover="this.style.borderColor=\'#ffffff66\';this.style.transform=\'translateY(-1px)\'" onmouseout="this.style.borderColor=\'#ffffff26\';this.style.transform=\'none\'"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93zm-1.29 19.5h2.04L6.49 3.24H4.3z"/></svg>Follow @DontDiisturb</a></footer>'
  +'</div>';
  wireWallet();
 }
