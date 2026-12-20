@@ -235,7 +235,8 @@ function render(){
  +'<div class="card"><div class="num">3</div><b>Read wallets onchain</b><span class="muted">Token accounts come straight from Solana RPC, matched to CoinGecko by mint and priced live.</span></div></div>'
  +'<footer>Updated '+new Date(s.updatedAt).toUTCString()+' · refreshes live in your browser · '+s.excluded.multichain+' bridged multichain tokens and '+s.excluded.stable+' stablecoins excluded.<br>'
  +'Data: CoinGecko API (<code>/coins/markets</code>, <code>/coins/list</code>, <code>/coins/{id}</code>) and GeckoTerminal onchain (<code>/networks/solana/trending_pools</code>). Wallet check: Solana RPC <code>getTokenAccountsByOwner</code> (SPL + Token-2022), read-only.<br>'
- +'Built for the Long Tail hackathon by CoinGecko × Superteam. Data only, not financial advice.</footer>'
+ +'Built for the Long Tail hackathon by CoinGecko × Superteam. Data only, not financial advice.<br>'
+ +'Follow on X: <a href="https://x.com/DontDiisturb" target="_blank" rel="noopener" style="color:#9db4ff;text-decoration:none">@DontDiisturb</a></footer>'
  +'</div>';
  wireWallet();
 }
